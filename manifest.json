@@ -5,17 +5,15 @@
   "scrapers": [
     {
       "id": "pakdrama",
-      "name": "CVN-PakDrama+",
-      "description": "Pakistani drama episode discovery from official sources.",
+      "name": "PakDrama+",
+      "description": "Pakistani drama stream finder",
       "version": "1.0.0",
       "author": "cartoncavalry-netizen",
       "supportedTypes": ["tv"],
       "filename": "providers/pakdrama.js",
       "enabled": true,
-      "formats": ["mp4", "hls", "m3u8"],
       "contentLanguage": ["ur"],
-      "limited": true,
-      "disabledPlatforms": []
+      "formats": ["mp4", "hls", "m3u8"]
     }
   ]
 }
